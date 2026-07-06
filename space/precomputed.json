@@ -1,0 +1,22 @@
+{
+ "lines that contain a vowel": {
+  "base": "[aeiouAEIOU]",
+  "tuned": ".*[AEIOUaeiou].*"
+ },
+ "lines that contain a 3-digit number": {
+  "base": "\\d{3}",
+  "tuned": ".*\\b([0-9]){3}\\b.*"
+ },
+ "lines that end with a digit": {
+  "base": "r\"^\\w+\\d$\"",
+  "tuned": "(.*)([0-9])"
+ },
+ "lines that contain two or more digits in a row": {
+  "base": "^\\d{2,}$",
+  "tuned": ".*([0-9]){2,}.*"
+ },
+ "lines that contain an uppercase letter": {
+  "base": "^[A-Z].*",
+  "tuned": ".*[A-Z].*"
+ }
+}

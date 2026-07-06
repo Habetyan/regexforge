@@ -1,0 +1,14 @@
+# HF Spaces / local demo dependencies.
+# gradio must stay <6: gradio 6.x requires huggingface-hub>=1.2, which
+# conflicts with transformers 4.56.2's huggingface-hub<1.0 pin. The <1.0
+# pin below keeps the resolver on a mutually compatible set.
+gradio>=5.0,<6
+huggingface-hub>=0.34.0,<1.0
+torch
+transformers==4.56.2
+peft>=0.18.0
+accelerate
+bitsandbytes
+regex>=2024.0.0
+exrex>=0.11
+greenery>=4.0

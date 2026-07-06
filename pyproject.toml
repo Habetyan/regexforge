@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regexforge"
+version = "0.1.0"
+description = "SFT + GRPO regex synthesis with an execution-based, held-out-test reward"
+requires-python = ">=3.10"
+dependencies = [
+    "exrex>=0.11",
+    "greenery>=4.0",
+    "regex>=2024.0.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+api = ["anthropic>=0.90"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

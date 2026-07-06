@@ -1,0 +1,21 @@
+# secrets — never commit
+.env
+.env.*
+
+# environments
+.venv/
+.venv-train/
+__pycache__/
+*.egg-info/
+
+# training artifacts (rebuild with scripts/run_gpu_pipeline.sh)
+data/
+outputs/
+logs/
+wandb/
+
+# misc
+.pytest_cache/
+.DS_Store
+.gradio/
+unsloth_compiled_cache/
